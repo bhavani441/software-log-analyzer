@@ -1,0 +1,8 @@
+2026-12-24 10:00 INFO Application started
+2026-12-24 10:01 DEBUG Reading configuration
+2026-12-24 10:02 WARNING Response is slow
+2026-12-24 10:03 ERROR Connection timeout
+2026-12-24 10:04 INFO Retrying connection
+2026-12-24 10:05 ERROR Connection timeout
+2026-12-24 10:06 CRITICAL Service unavailable
+2026-12-24 10:07 INFO Application stopped
